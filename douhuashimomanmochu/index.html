@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花石磨_传统石磨豆花_现磨豆花工艺</title>
+<meta name="description" content="豆花石磨深耕传统石磨豆花工艺，低温慢磨释出豆香，手工点制嫩滑豆花。了解选豆、泡豆、石磨磨浆与点卤全过程，体验现磨豆花的地道风味。">
+<meta name="keywords" content="豆花石磨,石磨豆花,传统豆花,现磨豆花">
+<meta name="theme-color" content="#1f6f5c">
+<link rel="canonical" href="https://www.douhuashimo.example/">
+<meta property="og:title" content="豆花石磨_传统石磨豆花_现磨豆花工艺">
+<meta property="og:description" content="低温慢磨、手工点制，豆花石磨以传统石磨工艺呈现细腻豆香与顺滑口感。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#154d41;
+  --brand-soft:#e3f1ec;
+  --accent:#d9873c;
+  --accent-soft:#fbeee0;
+  --ink:#1c2b27;
+  --muted:#5c6f6a;
+  --line:#d9e4e0;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(21,77,65,.09);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;letter-spacing:.04em;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#8ecdb8,var(--brand) 60%,var(--brand-dark));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;flex:none;
+  box-shadow:0 3px 10px rgba(31,111,92,.35);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.5rem .75rem;font-size:1rem;color:var(--brand-dark);
+}
+.nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.35rem;align-items:center}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink);
+  font-size:.95rem;font-weight:500;transition:background .25s,color .25s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a[aria-current="page"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:4.2rem 0 3.6rem;
+  background:linear-gradient(160deg,#eef7f3 0%,#f6faf8 55%,#fdf3e8 100%)}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-18%;width:46vw;height:46vw;
+  border-radius:50%;background:radial-gradient(circle,rgba(31,111,92,.13),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:600;
+  color:var(--brand-dark);background:var(--brand-soft);border-radius:999px;padding:.32rem .85rem;letter-spacing:.05em;
+}
+h1{font-size:clamp(2rem,4.4vw,3.15rem);line-height:1.22;margin:.9rem 0 .8rem;letter-spacing:.02em}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{font-size:clamp(1rem,1.3vw,1.12rem);color:var(--muted);margin:0 0 1.6rem;max-width:34em}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.78rem 1.5rem;
+  font-weight:600;font-size:.98rem;border:1px solid transparent;transition:transform .22s,box-shadow .22s,background .22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,92,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-3px);text-decoration:none}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-3px);text-decoration:none}
+.hero-media{position:relative}
+.hero-media img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.badge-float{
+  position:absolute;left:-14px;bottom:-18px;background:var(--card);border:1px solid var(--line);
+  border-radius:16px;padding:.8rem 1.05rem;box-shadow:var(--shadow);font-size:.85rem;line-height:1.5;
+}
+.badge-float strong{display:block;color:var(--brand-dark);font-size:1.05rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2rem 0 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;text-align:center;transition:transform .25s,box-shadow .25s}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--brand);letter-spacing:.01em}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* sections */
+section{scroll-margin-top:78px}
+.section-pad{padding:4.2rem 0}
+.section-head{max-width:44em;margin-bottom:2.2rem}
+.section-head h2{font-size:clamp(1.55rem,2.9vw,2.05rem);margin:.4rem 0 .7rem;letter-spacing:.02em}
+.section-head p{color:var(--muted);margin:0}
+.tag-label{color:var(--accent);font-size:.85rem;font-weight:700;letter-spacing:.14em}
+
+/* craft timeline */
+.craft{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.craft-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem}
+.step{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.25rem;
+  position:relative;transition:transform .25s,border-color .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-5px);border-color:var(--brand);box-shadow:var(--shadow)}
+.step-no{
+  width:36px;height:36px;border-radius:12px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.9rem;margin-bottom:.85rem;
+}
+.step h3{font-size:1.05rem;margin:0 0 .5rem}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* filter + cards */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--ink);transition:all .22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(31,111,92,.25)}
+.search-box{display:flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem .95rem;margin-left:auto}
+.search-box input{border:0;background:transparent;font-size:.9rem;padding:.35rem;min-width:8rem;color:var(--ink)}
+.search-box input:focus{outline:none}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.38rem .9rem;font-size:.85rem}
+.search-tip{font-size:.85rem;color:var(--muted);margin:0 0 1.1rem;min-height:1.4em}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9d8ce}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.08em;color:var(--brand-dark);
+  background:var(--brand-soft);border-radius:999px;padding:.16rem .62rem;
+}
+.card h3{font-size:1.06rem;margin:0;line-height:1.45}
+.card p{font-size:.9rem;color:var(--muted);margin:0;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:var(--muted);gap:.5rem}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:var(--card);
+  color:var(--muted);border-radius:999px;padding:.3rem .72rem;font-size:.8rem;transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.is-liked{background:#fdeceb;border-color:#e9a3a0;color:#c2453f}
+.fav-btn.is-fav{background:var(--accent-soft);border-color:#e6bd93;color:#a5642a}
+.no-result{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;font-size:.95rem}
+
+/* faq */
+.faq{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.faq-list{display:grid;gap:.85rem;max-width:56rem;margin-inline:auto}
+.faq-item{background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .22s}
+.faq-item[open]{border-color:var(--brand);background:var(--card);box-shadow:var(--shadow)}
+.faq-item summary{
+  list-style:none;cursor:pointer;padding:1rem 1.2rem;font-weight:600;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .25s}
+.faq-item[open] summary::after{content:"－"}
+.faq-ans{padding:0 1.2rem 1.1rem;font-size:.93rem;color:var(--muted);margin:0}
+
+/* story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.split h2{font-size:clamp(1.5rem,2.7vw,2rem);margin:.4rem 0 .8rem}
+.split p{color:var(--muted);margin:0 0 1rem}
+.checks{list-style:none;padding:0;margin:0 0 1.4rem;display:grid;gap:.6rem}
+.checks li{display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem}
+.checks li::before{
+  content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-dark);display:grid;place-items:center;font-size:.78rem;font-weight:700;margin-top:.15rem;
+}
+
+/* cta */
+.cta{
+  background:linear-gradient(140deg,var(--brand-dark),var(--brand) 62%,#2f8a72);
+  color:#fff;border-radius:26px;padding:clamp(2rem,4.5vw,3.2rem);margin:3.2rem 0;
+  position:relative;overflow:hidden;
+}
+.cta::before{content:"";position:absolute;right:-60px;top:-70px;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.09)}
+.cta h2{font-size:clamp(1.5rem,2.8vw,2.05rem);margin:0 0 .7rem;color:#fff}
+.cta p{color:rgba(255,255,255,.88);margin:0 0 1.5rem;max-width:38em}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta .btn-primary:hover{background:#f0f7f4;color:var(--brand-dark)}
+.btn-row-cta{position:relative;z-index:1}
+
+/* footer */
+footer{background:#143b33;color:#cfe4dc;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.96rem;margin:0 0 .8rem;letter-spacing:.05em}
+footer p,footer li{font-size:.88rem;color:#a9c8be}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer a{color:#cfe4dc}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fb2a7}
+
+/* toast + back to top */
+#toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#1c2b27;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  transition:opacity .28s,transform .28s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(31,111,92,.4);
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-4px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{order:-1}
+  .badge-float{left:auto;right:10px;bottom:-14px}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(21,77,65,.1);display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch;padding:.6rem .8rem 1rem;gap:.15rem}
+  .nav a{padding:.7rem .9rem;border-radius:12px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .section-pad{padding:3rem 0}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .stat{padding:.9rem .6rem}
+  .card-grid{grid-template-columns:1fr}
+  .hero{padding:2.8rem 0 2.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"豆花石磨",
+  "alternateName":"豆花石磨传统石磨豆花",
+  "description":"豆花石磨专注传统石磨豆花工艺，低温慢磨、手工点制，呈现细腻豆香与顺滑口感。",
+  "url":"https://www.douhuashimo.example/",
+  "logo":"https://www.douhuashimo.example/logo.png",
+  "slogan":"慢磨一口豆香",
+  "foundingDate":"2011",
+  "areaServed":"中国",
+  "knowsAbout":["石磨豆花","传统豆花工艺","现磨豆花","豆花点卤"],
+  "sameAs":["https://www.douhuashimo.example/weibo","https://www.douhuashimo.example/douyin"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"豆花石磨",
+  "url":"https://www.douhuashimo.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.douhuashimo.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="豆花石磨 首页">
+      <span class="logo-mark" aria-hidden="true">豆花</span>
+      <span>豆花石磨</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单 ☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="page">首页</a></li>
+        <li><a href="#craft">石磨工艺</a></li>
+        <li><a href="#menu">豆花系列</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">传统石磨工艺 · 每日现磨</span>
+          <h1>豆花石磨，<em>慢磨出的</em>一口豆香</h1>
+          <p class="lead">豆花石磨坚持用整粒黄豆与低速石磨石轮对话，用低温慢磨留住豆香，再用一勺卤水完成最后的点化。每一碗豆花石磨豆花，都从清晨磨浆的第一声石响开始。</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#menu">查看豆花系列</a>
+            <a class="btn btn-ghost" href="#craft">了解石磨工艺</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80" alt="豆花石磨店内石磨磨浆与新鲜豆花制作现场" width="1000" height="750" loading="eager">
+          <div class="badge-float"><strong>低温慢磨</strong>每分钟 28 转的艺术</div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>15年</b><span>石磨豆花专注工艺</span></div>
+        <div class="stat"><b>28转/分</b><span>石磨低速研磨标准</span></div>
+        <div class="stat"><b>6小时</b><span>黄豆温水泡发时长</span></div>
+        <div class="stat"><b>每日鲜磨</b><span>当天现磨当天售完</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad craft" id="craft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-label">CRAFT</span>
+        <h2>一碗豆花石磨豆花的六个工序</h2>
+        <p>从选豆到点卤，豆花石磨把传统豆花工艺拆成六个可被衡量的步骤，每一步都影响着豆花的细腻度与豆香的厚度。</p>
+      </div>
+      <div class="craft-grid">
+        <article class="step">
+          <div class="step-no">01</div>
+          <h3>选豆</h3>
+          <p>挑拣当年新收的圆粒黄豆，剔除瘪粒与杂质，只留下颗粒饱满、色泽均匀的原料，为石磨豆花打下扎实底子。</p>
+        </article>
+        <article class="step">
+          <div class="step-no">02</div>
+          <h3>泡豆</h3>
+          <p>温水浸泡约六小时，让豆粒吸足水分自然舒展。泡豆水温与时间决定磨出的豆浆是否清甜。</p>
+        </article>
+        <article class="step">
+          <div class="step-no">03</div>
+          <h3>石磨磨浆</h3>
+          <p>以石磨低速研磨替代高速刀片，减少摩擦生热，豆香不被高温压制，浆体呈现自然乳白。</p>
+        </article>
+        <article class="step">
+          <div class="step-no">04</div>
+          <h3>滤浆煮浆</h3>
+          <p>细布滤去豆渣，文火慢煮至沸腾后回降，撇净浮沫，豆浆风味变得醇厚而干净。</p>
+        </article>
+        <article class="step">
+          <div class="step-no">05</div>
+          <h3>点卤</h3>
+          <p>卤水沿着勺背缓缓点入，观察浆面凝结成絮。点卤的手法决定豆花石磨豆花是嫩是韧。</p>
+        </article>
+        <article class="step">
+          <div class="step-no">06</div>
+          <h3>静置成形</h3>
+          <p>关火静置数分钟，让豆花自然抱团。舀起时勺子能托住一整块，入口却近乎无渣，这是传统豆花工艺的检验标准。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" id="menu">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-label">MENU</span>
+        <h2>豆花石磨系列产品</h2>
+        <p>同一套石磨磨浆底子，衍生出不同吃法的现磨豆花。按类别筛选，或直接搜索你想试的那一碗。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="豆花系列筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="salty">咸口豆花</button>
+        <button class="chip" data-filter="sweet">甜口豆花</button>
+        <button class="chip" data-filter="drink">豆浆饮品</button>
+        <button class="chip" data-filter="snack">豆花小食</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索豆花、豆浆…" aria-label="搜索豆花系列">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="search-tip" id="searchTip" role="status" aria-live="polite"></p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="salty" data-keywords="麻辣 咸口 嫩豆花 石磨">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80" alt="麻辣咸口石磨豆花配红油与葱花" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">咸口豆花</span>
+            <h3>红油麻辣石磨豆花</h3>
+            <p>现磨豆花铺底，淋一勺自炼红油与酥脆黄豆，辣香之后是清楚的豆香回甘，适合喜欢重口的食客。</p>
+            <div class="card-meta">
+              <span>招牌 · 热食</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="salty" data-keywords="菌菇 清鲜 咸口 手作">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=80" alt="菌菇清汤石磨豆花碗装出品" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">咸口豆花</span>
+            <h3>菌菇清汤豆花</h3>
+            <p>三种山菌吊出清汤，与石磨豆花同温上桌，汤清而味厚，适合想静静品豆香的客人。</p>
+            <div class="card-meta">
+              <span>清鲜 · 淡口</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>86</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sweet" data-keywords="红糖 姜汁 甜口 古法">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=80" alt="红糖姜汁石磨豆花甜品碗" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">甜口豆花</span>
+            <h3>红糖姜汁冰豆花</h3>
+            <p>嫩豆花浇上熬制红糖与少量姜汁，冰镇后入口即化，甜度克制，豆香仍是主角。</p>
+            <div class="card-meta">
+              <span>古法红糖</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>204</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sweet" data-keywords="桂花 蜂蜜 甜口 四季">
+          <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?auto=format&fit=crop&w=700&q=80" alt="桂花蜂蜜石磨豆花装盘特写" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">甜口豆花</span>
+            <h3>桂花蜂蜜豆花</h3>
+            <p>桂花糖与花蜜点缀在豆花石磨豆花之上，香气轻盈，一年四季都不会出错的选择。</p>
+            <div class="card-meta">
+              <span>四季经典</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>157</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drink" data-keywords="现磨 原浆 豆浆 石磨">
+          <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?auto=format&fit=crop&w=700&q=80" alt="现磨石磨原浆豆浆杯装" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">豆浆饮品</span>
+            <h3>石磨原浆豆浆</h3>
+            <p>与豆花同源的磨浆底子，不加增稠剂，微温时豆香最浓，冷藏后口感更清爽。</p>
+            <div class="card-meta">
+              <span>无添加</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>243</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drink" data-keywords="黑芝麻 豆浆 营养">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80" alt="黑芝麻石磨豆浆深色饮品" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">豆浆饮品</span>
+            <h3>黑芝麻石磨豆浆</h3>
+            <p>黑芝麻现炒后与黄豆同磨，颜色沉，香气厚，适合冬日早晨的一杯暖手热饮。</p>
+            <div class="card-meta">
+              <span>冬季限定</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>119</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="snack" data-keywords="豆皮 小食 手工 石磨">
+          <img src="https://images.unsplash.com/photo-1506354666786-959d6d497f1a?auto=format&fit=crop&w=700&q=80" alt="手工石磨豆浆豆皮小食" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">豆花小食</span>
+            <h3>手工豆皮小食</h3>
+            <p>豆浆表面结出的薄皮切条调味，口感弹韧，是豆花石磨门店里最受欢迎的下饭小食。</p>
+            <div class="card-meta">
+              <span>限量现做</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="snack" data-keywords="糯米 酒酿 豆花 小食">
+          <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=700&q=80" alt="酒酿小圆子石磨豆花甜品小食" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">豆花小食</span>
+            <h3>酒酿圆子豆花</h3>
+            <p>微甜酒酿配糯米小圆子，豆花托底，层次从清到糯，适合作为一餐的收尾。</p>
+            <div class="card-meta">
+              <span>甜品搭配</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" id="story">
+    <div class="wrap">
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80" alt="豆花石磨师傅在灶台前观察豆浆点卤状态" width="900" height="720" loading="lazy">
+        <div>
+          <span class="tag-label">STORY</span>
+          <h2>为什么豆花石磨坚持低速慢磨</h2>
+          <p>高速刀片会把豆子打碎在几秒之内，温度迅速上升，香气随之散掉。石磨的颗粒间隙更大，研磨速度慢，豆粒被一层层挤开，香味留在浆里，这也是传统豆花工艺难以被替代的原因。</p>
+          <ul class="checks">
+            <li>石磨纹理自然，浆体温和，豆香层次更完整。</li>
+            <li>低温研磨减少蛋白质变性，豆花更易成块、口感更滑。</li>
+            <li>每批浆当日用完，现磨豆花不留隔夜。</li>
+            <li>点卤全靠手感，不以凝固剂粉冲刺硬速度。</li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#contact">预约到店体验</a>
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad faq" id="faq">
+    <div class="wrap">
+      <div class="section-head" style="margin-inline:auto;text-align:center">
+        <span class="tag-label">FAQ</span>
+        <h2>关于豆花石磨的常见问答</h2>
+        <p>把最常被问到的问题集中在这里，点击即可展开。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>石磨豆花和普通豆花有什么不同？</summary>
+          <p class="faq-ans">差别主要在磨浆环节。石磨转速低、摩擦生热少，豆香保留更完整；点卤后凝块更细密，入口顺滑但仍能尝到豆浆本味，不会只有凝固剂的味道。</p>
+        </details>
+        <details class="faq-item">
+          <summary>豆花石磨豆花每天都是现磨的吗？</summary>
+          <p class="faq-ans">是的。门店清晨开始泡豆、磨浆、煮浆与点卤，当天售完即止。现磨豆花的含水量高，不建议隔夜保存，因此不做提前量产。</p>
+        </details>
+        <details class="faq-item">
+          <summary>咸口和甜口的豆花，用同一批豆花吗？</summary>
+          <p class="faq-ans">使用同一批石磨豆花，区别只在调味与温度。甜口多走冰镇或温食路线，咸口则趁热上桌，让豆花的香气更突出。</p>
+        </details>
+        <details class="faq-item">
+          <summary>在家用石磨做豆花需要注意什么？</summary>
+          <p class="faq-ans">泡豆时间、磨浆细度与点卤速度是关键。家用手摇石磨建议磨两遍再过滤，缩短磨浆与点卤之间的间隔，成品会更嫩滑。</p>
+        </details>
+        <details class="faq-item">
+          <summary>可以只买石磨豆浆，不点豆花吗？</summary>
+          <p class="faq-ans">可以。原浆豆浆与豆花同源，独立装杯出售，甜度可按需求调整，也支持自带杯具。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div class="btn-row-cta">
+          <h2>来豆花石磨，喝一碗刚点好的豆花</h2>
+          <p>每日上午十点至晚上九点，现磨豆花现点现盛。到店前可先收藏本页，方便查看当日豆花口味。</p>
+          <div class="btn-row">
+            <button class="btn btn-primary" type="button" id="favMain" aria-pressed="false">♡ 收藏本页</button>
+            <button class="btn btn-primary" type="button" id="shareBtn">分享给朋友</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>豆花石磨</h4>
+        <p>以传统石磨豆花工艺为核心，坚持低温慢磨、手工点卤，让每一碗现磨豆花都保有清楚的豆香与细腻口感。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#craft">石磨工艺</a></li>
+          <li><a href="#menu">豆花系列</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>到店信息</h4>
+        <ul>
+          <li>营业时间：10:00 – 21:00</li>
+          <li>地址：青禾街 18 号一层</li>
+          <li>电话：0571-8888 6621</li>
+          <li>每日现磨，售完即止</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 豆花石磨 · 传统石磨豆花与现磨豆花工艺</span>
+      <span>本站内容用于品牌介绍，产品以门店当日供应为准。</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '菜单 ✕' : '菜单 ☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var grid = document.getElementById('cardGrid');
+  var tip = document.getElementById('searchTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+  var noResultEl = document.createElement('p');
+  noResultEl.className = 'no-result';
+  noResultEl.textContent = '没有找到匹配的豆花系列，换个关键词试试，例如“豆浆”或“甜口”。';
+  noResultEl.hidden = true;
+  grid.appendChild(noResultEl);
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var matchCat = (currentCat === 'all') || (cat === currentCat);
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResultEl.hidden = visible !== 0;
+    if(kw){
+      tip.textContent = visible ? '已为你筛选出 ' + visible + ' 款豆花系列。' : '暂无匹配结果，请尝试其他关键词。';
+    } else {
+      tip.textContent = visible ? '当前分类共 ' + visible + ' 款豆花产品。' : '暂无匹配结果，请尝试其他分类。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  applyFilter();
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var num = parseInt(span.textContent, 10) || 0;
+      var liked = btn.classList.toggle('is-liked');
+      span.textContent = liked ? num + 1 : Math.max(0, num - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞，谢谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  var favMain = document.getElementById('favMain');
+  favMain.addEventListener('click', function(){
+    var fav = favMain.classList.toggle('is-fav');
+    favMain.setAttribute('aria-pressed', fav ? 'true' : 'false');
+    favMain.textContent = fav ? '♥ 已收藏本页' : '♡ 收藏本页';
+    showToast(fav ? '已收藏豆花石磨页面' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if (navigator.share) {
+      navigator.share({
+        title: document.title,
+        text: '豆花石磨：慢磨出的一口豆香',
+        url: window.location.href
+      }).catch(function(){ showToast('已取消分享'); });
+    } else {
+      showToast('请复制地址栏链接分享给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
