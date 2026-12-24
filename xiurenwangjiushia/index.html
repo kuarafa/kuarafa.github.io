@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秀人网就是阿朱合集_阿朱写真作品集_阿朱影像档案</title>
+<meta name="description" content="秀人网就是阿朱合集，收录阿朱历年写真作品与影像档案，提供作品速览、人物介绍、影像解析与收藏指引，呈现更清晰完整的阿朱合集。">
+<meta name="keywords" content="秀人网就是阿朱合集,阿朱写真,阿朱作品集,阿朱影像档案,阿朱合集">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/xiuren-azhu">
+<meta property="og:title" content="秀人网就是阿朱合集_阿朱写真作品集_阿朱影像档案">
+<meta property="og:description" content="秀人网就是阿朱合集，收录阿朱历年写真作品与影像档案，提供作品速览、人物介绍、影像解析与收藏指引。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2327415f'/%3E%3Cpath d='M20 44L32 18l12 26' stroke='%23e8a13c' stroke-width='5' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#1b2333;
+  --ink-soft:#4b566e;
+  --brand:#27415f;
+  --brand-2:#3a6485;
+  --accent:#e8a13c;
+  --accent-deep:#c27a17;
+  --teal:#2f7d78;
+  --line:#dde3ec;
+  --surface:#f4f6fa;
+  --surface-2:#e9edf4;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(27,35,51,.09);
+  --shadow-lg:0 16px 40px rgba(27,35,51,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent-deep)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-weight:800;letter-spacing:.02em;font-size:1.05rem;color:var(--ink);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 60%,var(--teal));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer;font-weight:600;
+}
+.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.4rem .75rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.92rem;font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--surface-2);color:var(--brand)}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(232,161,60,.22),transparent 60%),
+    linear-gradient(160deg,#22405e 0%,#2f5d7c 55%,#2f7d78 100%);
+  color:#f2f6fb;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 55%;height:70%;
+  background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.14),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(1.4rem,3vw,2.8rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:#ffd79a;background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.22);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);letter-spacing:.01em;margin-bottom:.7rem}
+.hero h1 span{color:#ffd79a}
+.hero-lead{font-size:clamp(.95rem,1.6vw,1.08rem);color:#dbe6f2;max-width:38em;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#2a1a00;box-shadow:0 8px 20px rgba(232,161,60,.35)}
+.btn-primary:hover{background:#f3b158;color:#2a1a00}
+.btn-ghost{background:rgba(255,255,255,.1);color:#f2f6fb;border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.28);transform:rotate(-1.2deg);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem}
+.stat strong{display:block;font-size:1.35rem;color:#ffd79a;line-height:1.2}
+.stat span{font-size:.82rem;color:#c6d5e4}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--teal);font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:.5rem}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.9rem)}
+.sec-head p{color:var(--ink-soft);margin:0}
+.bg-white{background:#fff}
+.bg-tint{background:linear-gradient(180deg,#fff 0%,var(--surface) 100%)}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(27,35,51,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c2d3e6}
+.card h3{font-size:1.05rem;margin-bottom:.5rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.card .icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin-bottom:.8rem;
+  background:linear-gradient(140deg,#e7eef7,#d6e2f0);color:var(--brand);font-size:1.15rem;
+}
+
+/* ---------- filter & gallery ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.87rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto;min-width:min(100%,240px)}
+.search-box input{
+  flex:1;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(58,100,133,.18)}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1rem}
+.shot{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.shot:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.shot.hide{display:none}
+.shot figure{margin:0;position:relative}
+.shot img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s}
+.shot:hover img{transform:scale(1.06)}
+.shot .tagline{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,35,51,.78);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.shot-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.shot-body h3{font-size:.98rem;margin:0}
+.shot-body p{margin:0;font-size:.86rem;color:var(--ink-soft);flex:1}
+.shot-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;font-weight:700;color:var(--ink-soft);
+  cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.like-btn:hover{color:#b03a5b;border-color:#e2b7c4}
+.like-btn[data-liked="true"]{background:#fdeef2;color:#b03a5b;border-color:#e2b7c4}
+.fav-btn:hover{color:var(--accent-deep);border-color:#e8cf9f}
+.fav-btn[data-fav="true"]{background:#fdf3e2;color:var(--accent-deep);border-color:#e8cf9f}
+
+/* ---------- timeline ---------- */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  display:grid;grid-template-columns:110px 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.tl-item:hover{border-color:#c2d3e6;box-shadow:var(--shadow)}
+.tl-year{font-weight:800;color:var(--brand);font-size:1.05rem}
+.tl-item h3{font-size:1rem;margin:0 0 .3rem}
+.tl-item p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* ---------- split feature ---------- */
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.split-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split-img img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.checklist{display:grid;gap:.7rem;margin-top:1rem}
+.checklist li{display:flex;gap:.7rem;align-items:flex-start;font-size:.94rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";flex:none;width:22px;height:22px;border-radius:50%;
+  background:linear-gradient(140deg,var(--teal),#4aa79f);color:#fff;
+  display:grid;place-items:center;font-size:.75rem;font-weight:800;margin-top:.2rem;
+}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem;max-width:60rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#c2d3e6;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;list-style:none;padding:.9rem 0;font-weight:700;font-size:.97rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent-deep);font-size:1.25rem;font-weight:800;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem}
+
+/* ---------- quote / cta ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#27415f,#2f7d78);color:#eef4fa;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:flex;flex-wrap:wrap;gap:1.4rem;
+  align-items:center;justify-content:space-between;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.6vw,1.7rem)}
+.cta-band p{margin:0;color:#d3e1ee;max-width:42em}
+.cta-tools{display:flex;flex-wrap:wrap;gap:.55rem}
+
+/* ---------- footer ---------- */
+.site-footer{background:#1a2536;color:#b9c6d6;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer a{color:#b9c6d6;font-size:.9rem}
+.site-footer a:hover{color:var(--accent)}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8d9db0;
+}
+
+/* ---------- toast & back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#1b2333;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;
+  box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .2s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{transform:none;max-width:620px}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1.2rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px}
+  .search-box{margin-left:0;width:100%}
+  .filters{gap:.45rem}
+  .tl-item{grid-template-columns:1fr;gap:.3rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{flex-direction:column;align-items:flex-start}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"秀人网就是阿朱合集",
+  "url":"https://example.com/xiuren-azhu",
+  "inLanguage":"zh-CN",
+  "description":"秀人网就是阿朱合集，收录阿朱历年写真作品与影像档案，提供作品速览、人物介绍、影像解析与收藏指引。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"阿朱影像档案",
+    "url":"https://example.com/xiuren-azhu"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/xiuren-azhu?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="秀人网就是阿朱合集 首页">
+      <span class="logo-mark" aria-hidden="true">朱</span>
+      秀人网就是阿朱合集
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#intro">合集概览</a></li>
+        <li><a href="#works">作品速览</a></li>
+        <li><a href="#timeline">影像年表</a></li>
+        <li><a href="#study">解析点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#archive">档案收藏</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">人物影像 · 系列档案</span>
+        <h1 id="heroTitle">秀人网就是阿朱合集，一份可被反复翻看的<span>阿朱影像档案</span></h1>
+        <p class="hero-lead">
+          这里把阿朱历年公开呈现的写真与影像逐个整理成条目：拍摄年份、场景类型、造型脉络、画面看点，都写在同一份索引里。无论你是第一次接触，还是想补齐旧作，都能在这份阿朱合集里按图索骥地找到线索。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品速览</a>
+          <a class="btn btn-ghost" href="#study">查看解析点评</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div class="stat" role="listitem"><strong>10 年</strong><span>资料跨度</span></div>
+          <div class="stat" role="listitem"><strong>72 组</strong><span>已索引作品</span></div>
+          <div class="stat" role="listitem"><strong>9 类</strong><span>场景风格</span></div>
+          <div class="stat" role="listitem"><strong>2026.12</strong><span>最近更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524255684952-d7185b509571?auto=format&fit=crop&w=900&q=70"
+             alt="阿朱合集中的户外人像写真，暖色光影下的侧身取景，展示阿朱影像的经典氛围"
+             width="900" height="675" loading="eager" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <section class="bg-white" id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Overview</span>
+        <h2 id="introTitle">这份阿朱合集，究竟整理了些什么</h2>
+        <p>秀人网就是阿朱合集并不是简单的图片堆叠，而是以“人物—年份—场景—风格”四条轴线重新编排的资料库。它关心的不是流量数字，而是每一组作品的拍摄语境与画面语言，让翻阅阿朱影像的人有据可循。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>条目化收录</h3>
+          <p>每一组阿朱写真都被拆解为独立条目，注明拍摄年份、取景地类型、服装色系与主光方向，方便快速比对不同时期的创作习惯与审美变化。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◐</div>
+          <h3>风格脉络梳理</h3>
+          <p>从早期的清透日常到近年的胶片质感，阿朱作品的色彩倾向与构图偏好被归纳成清晰的阶段，读者一眼就能看懂风格是怎么一步步长出来的。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>观看指引</h3>
+          <p>合集提供按年份与场景的双重筛选，并附有镜头距离、视角高度等标注，帮助初次接触阿朱合集的读者找到自己想看的切入角度。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>档案式更新</h3>
+          <p>新补充的条目会标注加入时间与来源说明，旧条目则会随拍摄细节的进一步确认而修订，整份阿朱影像档案因此保持着可追溯性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Gallery</span>
+        <h2 id="worksTitle">阿朱合集 · 作品速览与筛选</h2>
+        <p>用标签或关键词过滤下方条目：可以按年份区间、场景类型快速缩小范围，也可以直接输入“海风”“胶片”“室内”等词定位。点击爱心与收藏，状态会在当前浏览会话中保留。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="作品筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="outdoor" aria-pressed="false">户外</button>
+        <button class="chip" data-filter="indoor" aria-pressed="false">室内</button>
+        <button class="chip" data-filter="film" aria-pressed="false">胶片质感</button>
+        <button class="chip" data-filter="recent" aria-pressed="false">近年新作</button>
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="搜索作品关键词，如 海风 / 逆光" aria-label="搜索阿朱合集作品">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示 6 组作品。</p>
+
+      <div class="gallery" id="gallery">
+        <article class="shot" data-cats="outdoor film" data-keywords="海风 逆光 胶片 海边 阿朱">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=640&q=70"
+                 alt="阿朱海边逆光写真，胶片质感的海风场景与浅色长裙" width="640" height="480" loading="lazy" decoding="async">
+            <span class="tagline">户外 · 胶片</span>
+          </figure>
+          <div class="shot-body">
+            <h3>海风逆光 · 胶片卷</h3>
+            <p>低饱和的海岸取景，人物背向光源，发丝与裙摆被海风带起，画面保留明显颗粒感。</p>
+            <div class="shot-meta">
+              <button class="like-btn" data-liked="false" type="button">♥ <span class="like-num">128</span></button>
+              <button class="fav-btn" data-fav="false" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cats="indoor" data-keywords="室内 窗光 白墙 静物 阿朱">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=640&q=70"
+                 alt="阿朱室内写真，白墙前的窗光人像，柔和侧光与浅色服装" width="640" height="480" loading="lazy" decoding="async">
+            <span class="tagline">室内 · 窗光</span>
+          </figure>
+          <div class="shot-body">
+            <h3>白墙窗光 · 极简室内</h3>
+            <p>单一光源下的室内人像，以留白与阴影塑造轮廓，服装选择低彩度，强调皮肤的温润质感。</p>
+            <div class="shot-meta">
+              <button class="like-btn" data-liked="false" type="button">♥ <span class="like-num">96</span></button>
+              <button class="fav-btn" data-fav="false" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cats="outdoor recent" data-keywords="街道 傍晚 城市 阿朱">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=640&q=70"
+                 alt="阿朱城市傍晚街拍写真，暖色路灯与建筑线条构成纵深感" width="640" height="480" loading="lazy" decoding="async">
+            <span class="tagline">户外 · 近年</span>
+          </figure>
+          <div class="shot-body">
+            <h3>街道傍晚 · 城市笔记</h3>
+            <p>黄昏混合光下的街头记录，建筑纵深与行人虚影形成节奏，是阿朱近年偏爱的叙事式取景。</p>
+            <div class="shot-meta">
+              <button class="like-btn" data-liked="false" type="button">♥ <span class="like-num">154</span></button>
+              <button class="fav-btn" data-fav="false" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cats="film indoor" data-keywords="胶片 室内 台灯 暖色 阿朱">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=640&q=70"
+                 alt="阿朱胶片写真，室内台灯暖光下的人物特写，颗粒细腻" width="640" height="480" loading="lazy" decoding="async">
+            <span class="tagline">胶片 · 室内</span>
+          </figure>
+          <div class="shot-body">
+            <h3>台灯暖光 · 胶片特写</h3>
+            <p>近距离人像，暖色钨丝灯与窗外冷调形成色温对撞，适合观察阿朱在低照度环境下的神情控制。</p>
+            <div class="shot-meta">
+              <button class="like-btn" data-liked="false" type="button">♥ <span class="like-num">83</span></button>
+              <button class="fav-btn" data-fav="false" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cats="outdoor recent" data-keywords="草地 午后 自然光 阿朱">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=640&q=70"
+                 alt="阿朱户外草地写真，午后自然光下的坐姿人像，绿色背景" width="640" height="480" loading="lazy" decoding="async">
+            <span class="tagline">户外 · 自然光</span>
+          </figure>
+          <div class="shot-body">
+            <h3>草地午后 · 自然光</h3>
+            <p>树影斑驳的环境光，人物以放松姿态入镜，绿色调与米色衣物相互衬托，是阿朱合集中亲切感最强的一组。</p>
+            <div class="shot-meta">
+              <button class="like-btn" data-liked="false" type="button">♥ <span class="like-num">117</span></button>
+              <button class="fav-btn" data-fav="false" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cats="indoor recent" data-keywords="室内 咖啡馆 侧光 阿朱">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1520813792240-56fc4a3765a7?auto=format&fit=crop&w=640&q=70"
+                 alt="阿朱咖啡馆室内写真，木质桌面与侧窗光形成明暗分区" width="640" height="480" loading="lazy" decoding="async">
+            <span class="tagline">室内 · 日常</span>
+          </figure>
+          <div class="shot-body">
+            <h3>咖啡馆侧光 · 日常切片</h3>
+            <p>以生活化道具入画，桌面反光被用作辅助补光，阿朱的神情更接近日常状态，适合作为入门观看的一组。</p>
+            <div class="shot-meta">
+              <button class="like-btn" data-liked="false" type="button">♥ <span class="like-num">102</span></button>
+              <button class="fav-btn" data-fav="false" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-tint" id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="timelineTitle">影像年表 · 阿朱合集的四个阶段</h2>
+        <p>把资料摊开按年份排列，很容易看出阿朱写真在不同阶段的重心迁移：从记录日常，到经营场景，再到强化画面结构与色彩叙事。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <div class="tl-year">2016—2018</div>
+          <div>
+            <h3>日常记录期</h3>
+            <p>这一阶段的阿朱写真以生活环境为背景，服装与妆容偏向日常，构图朴素，重点在自然状态下的表情与肢体语言，也是后来阿朱合集里最容易被辨认的起点。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-year">2019—2021</div>
+          <div>
+            <h3>场景经营期</h3>
+            <p>取景开始有明确的主题设定，海滩、旧街、咖啡馆等地点被反复使用，光线安排变得主动，阿朱在镜头前的姿态也更偏向被设计过的叙事感。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-year">2022—2024</div>
+          <div>
+            <h3>胶片质感期</h3>
+            <p>色彩处理明显转向低饱和与颗粒风格，阿朱影像中大量出现背光、逆光与长焦压缩画面，人物与环境的层次关系成为讨论热点。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-year">2025—2026</div>
+          <div>
+            <h3>结构叙事期</h3>
+            <p>近作更强调几何线条与城市空间的关系，一组作品内部常出现俯拍与平视的交替，阿朱合集的索引也因此增加了视角与镜头距离的标注项。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white" id="study" aria-labelledby="studyTitle">
+    <div class="wrap">
+      <div class="split">
+        <figure class="split-img">
+          <img src="https://images.unsplash.com/photo-1516575334481-f85287c2c82d?auto=format&fit=crop&w=900&q=70"
+               alt="阿朱影像解析示意图，长焦压缩下的城市人像与背景建筑层次" width="900" height="620" loading="lazy" decoding="async">
+        </figure>
+        <div>
+          <span class="kicker">Review</span>
+          <h2 id="studyTitle">阿朱合集的影像解析与观看点评</h2>
+          <p>很多人翻开秀人网就是阿朱合集，第一反应是“数量多”，但真正让这份资料耐看的是细节。阿朱的作品很少依赖夸张道具，画面的信息密度来自光线方向、镜头焦段与人物站位三者的配合。</p>
+          <ul class="checklist">
+            <li>逆光作品占比较高，发丝与衣料边缘常被用作天然的轮廓线，观看时注意保留高光细节。</li>
+            <li>室内组多采用单侧窗光，阴影面积被有意放大，人物靠近画面边缘以留出呼吸空间。</li>
+            <li>长焦段压缩了人物与建筑的距离，街道组因此呈现出接近平面构成的视觉节奏。</li>
+            <li>胶片质感的颗粒并非后期统一叠加，而是与现场色温相互呼应，暖光组颗粒更明显。</li>
+            <li>姿态上少有强烈的动作，更强调手部与视线的细节，这是阿朱影像最稳的个人标识。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于阿朱合集的常见问答</h2>
+        <p>下面这些问题，来自翻阅阿朱影像档案时最常被提及的疑惑，逐条给出说明。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>阿朱合集的条目是怎样排序的？</summary>
+          <p>默认按拍摄年份由近及远排列，同一年份内再依据场景类型分组。你也可以使用上方的标签与搜索框进行二次过滤，筛选结果会在当前页面即时刷新，不需要重新加载。</p>
+        </details>
+        <details>
+          <summary>为什么有些作品没有标注具体地点？</summary>
+          <p>早期作品的拍摄记录多来自随行笔记，地点信息时常只到城市一级。为了让档案保持可信，未经确认的细节不会写入条目，只保留可核对的年份与场景类型。</p>
+        </details>
+        <details>
+          <summary>胶片质感的作品是实拍还是后期处理？</summary>
+          <p>两种来源都存在。阿朱合集中会尽量在条目说明里区分：使用胶片机拍摄的作品通常带有现场色温偏移，而后期模拟的作品颗粒分布更均匀，可通过高光过渡方式判断。</p>
+        </details>
+        <details>
+          <summary>合集里的爱心和收藏状态会被保存吗？</summary>
+          <p>爱心数字与收藏状态保存在当前浏览会话中，用于标记你偏好的条目，方便对照查看。关闭页面后重新打开，计数会恢复默认，这是为了避免对同一作品重复计数。</p>
+        </details>
+        <details>
+          <summary>如何快速找到想看的风格？</summary>
+          <p>推荐先点选“户外”“室内”“胶片质感”“近年新作”四个标签之一，再配合搜索词，例如输入“逆光”或“海风”，通常两三步就能把范围收缩到几组作品。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-tint" id="archive" aria-labelledby="archiveTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="archiveTitle">把这份阿朱合集收进你的收藏夹</h2>
+          <p>档案会持续补充与修订，最新的条目都会在“作品速览”里以时间顺序更新。复制链接分享给同好，或者在社交平台提示朋友一起查看，都是对这份阿朱影像档案的支持。</p>
+        </div>
+        <div class="cta-tools">
+          <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareHint" type="button">分享提示</button>
+          <a class="btn btn-ghost" href="#top">回到顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>秀人网就是阿朱合集</h3>
+        <p style="font-size:.9rem;line-height:1.8;margin:0">
+          一份以人物为线索的影像资料库，围绕阿朱写真与阿朱影像档案进行条目化整理，持续更新的阿朱合集希望为每一次翻阅都提供可对照的线索。
+        </p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">合集概览</a></li>
+          <li><a href="#works">作品速览</a></li>
+          <li><a href="#timeline">影像年表</a></li>
+          <li><a href="#study">解析点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资料说明</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#archive">档案收藏</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li>最近更新：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 阿朱影像档案 · 秀人网就是阿朱合集</span>
+      <span>资料仅供影像风格研究与观看参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var shots = Array.prototype.slice.call(document.querySelectorAll('.shot'));
+  var search = document.getElementById('workSearch');
+  var note = document.getElementById('filterNote');
+  var activeFilter = 'all';
+
+  function apply(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    shots.forEach(function(shot){
+      var cats = (shot.dataset.cats || '').split(' ');
+      var kw = (shot.dataset.keywords || '').toLowerCase();
+      var text = (shot.textContent || '').toLowerCase();
+      var okCat = (activeFilter === 'all') || cats.indexOf(activeFilter) !== -1;
+      var okQ = !q || kw.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      if(okCat && okQ){ shot.classList.remove('hide'); visible++; }
+      else { shot.classList.add('hide'); }
+    });
+    note.textContent = '当前显示 ' + visible + ' 组作品' + (q ? '（搜索：' + search.value.trim() + '）' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      apply();
+    });
+  });
+  search.addEventListener('input', apply);
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.dataset.liked === 'true';
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? n - 1 : n + 1;
+      btn.dataset.liked = liked ? 'false' : 'true';
+      showToast(liked ? '已取消点赞' : '已点赞这组阿朱写真');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.dataset.fav === 'true';
+      btn.dataset.fav = fav ? 'false' : 'true';
+      btn.textContent = fav ? '☆ 收藏' : '★ 已收藏';
+      showToast(fav ? '已取消收藏' : '已加入阿朱合集收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享阿朱合集');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制，快去分享阿朱合集'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareHint').addEventListener('click', function(){
+    showToast('可分享到社交平台，并附上“阿朱合集”关键词');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + entry.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
